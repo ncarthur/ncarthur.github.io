@@ -1,6 +1,6 @@
-# Welcome Home
+# Hi, I'm Nick.  I'm a software developer.
 
-Hi, I'm Nick.  I'm a software developer.
+I'll add more here later.
 
 # My projects
 

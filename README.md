@@ -1,7 +1,3 @@
-# Hi, I'm Nick.  I'm a software developer.
-
-I'll add more here later.
-
 # My projects
 
 Check out some of the cool stuff I've made.

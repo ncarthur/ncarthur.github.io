@@ -4,7 +4,7 @@ Hi, I'm Nick.  I'm a software developer.
 
 # My Projects
 
-Check out some of the cool and stuff I've made.
+Check out some of the cool stuff I've made.
 
 ## Conway's Game of Life
 
